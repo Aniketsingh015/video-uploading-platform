@@ -142,6 +142,9 @@ export const UploadModal = ({ open, onClose, onUploadComplete, token }) => {
           <DialogTitle className="text-2xl font-bold" style={{ fontFamily: 'Manrope, sans-serif' }}>
             Upload Video
           </DialogTitle>
+          <DialogDescription className="text-zinc-400">
+            Upload and process your video files with AI-powered content analysis
+          </DialogDescription>
         </DialogHeader>
 
         <div className="space-y-6 mt-4">
