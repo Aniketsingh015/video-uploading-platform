@@ -1,0 +1,83 @@
+{
+  "summary": {
+    "total_tests": 12,
+    "passed_tests": 12,
+    "failed_tests": 0,
+    "success_rate": 100.0,
+    "timestamp": "2025-12-24T19:27:45.650721"
+  },
+  "test_results": [
+    {
+      "test": "User Registration",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-24T19:27:42.919734"
+    },
+    {
+      "test": "User Login",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-24T19:27:43.184984"
+    },
+    {
+      "test": "Get Current User",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-24T19:27:43.222548"
+    },
+    {
+      "test": "List Videos (Empty)",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-24T19:27:43.262614"
+    },
+    {
+      "test": "Video Upload",
+      "success": true,
+      "details": "Status: 200, Video ID: 939175e9-8089-4ca7-ae12-8c322f91a6e2",
+      "timestamp": "2025-12-24T19:27:43.326071"
+    },
+    {
+      "test": "Get Video",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-24T19:27:45.368762"
+    },
+    {
+      "test": "List Videos (With Content)",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-24T19:27:45.410462"
+    },
+    {
+      "test": "Filter Videos by Status",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-24T19:27:45.455924"
+    },
+    {
+      "test": "Admin Access as Editor (Should Fail)",
+      "success": true,
+      "details": "Status: 403",
+      "timestamp": "2025-12-24T19:27:45.492169"
+    },
+    {
+      "test": "Unauthorized Access (Should 401)",
+      "success": true,
+      "details": "Status: 401",
+      "timestamp": "2025-12-24T19:27:45.570380"
+    },
+    {
+      "test": "Invalid Endpoint (Should 404)",
+      "success": true,
+      "details": "Status: 404",
+      "timestamp": "2025-12-24T19:27:45.609174"
+    },
+    {
+      "test": "Delete Video",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2025-12-24T19:27:45.650267"
+    }
+  ]
+}
