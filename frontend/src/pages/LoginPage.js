@@ -21,6 +21,10 @@ export const LoginPage = () => {
     }
   }, [user, navigate]);
 
+  if (user) {
+    return null;
+  }
+
   const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);
